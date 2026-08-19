@@ -45,7 +45,7 @@ def send_email(repositories: List[Repository]):
         with smtplib.SMTP("smtp.qq.com", 587) as server:
             server.ehlo()
             server.starttls()
-            server.login( send_email, auth_code)
+            server.login( sender_email, auth_code)
             server.sendmail(sender_email, [receiver_email], msg.as_string())
             print(f"邮件已送至")
             server.quit()
