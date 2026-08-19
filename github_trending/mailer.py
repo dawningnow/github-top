@@ -46,7 +46,7 @@ def send_email(repositories: List[Repository]):
             server.ehlo()
             server.starttls()
             server.login( send_email, auth_code)
-            server.sendmail(send_email, [receiver_email], msg.as_string())
+            server.sendmail(sender_email, [receiver_email], msg.as_string())
             print(f"邮件已送至")
             server.quit()
         return True
