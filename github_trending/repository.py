@@ -12,6 +12,5 @@ class Repository:
     language: str  # 主要编程语言
     stars: str  # 星标数
     today_stars: str  # 今日星标数
-    rank: int = 0  # 排名
     url: str = ""  # 仓库地址
     summary: str = ""  # 仓库摘要

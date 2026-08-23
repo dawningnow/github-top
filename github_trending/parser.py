@@ -64,7 +64,4 @@ def parse_trending_repositories(html_content) -> List[Repository]:
     # 按今日星标数由多到少排序（假设today_stars是整数）
     repositories.sort(key=lambda x: int(x.today_stars) if x.today_stars else 0, reverse=True)
 
-    for idx, repo in enumerate(repositories):
-        repo.rank = idx + 1
-    
     return repositories
